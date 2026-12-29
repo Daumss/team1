@@ -13,14 +13,42 @@ public class end : MonoBehaviour
         StartCoroutine(run());
     }
 
-    private IEnumerator run() 
+    private IEnumerator run()
     {
         yield return new WaitForSeconds(3f);
+
         try
-        { GameObject.Find("XP").GetComponent<TextMeshProUGUI>().text = "Á¡¼ö: " + GameObject.Find("DataTransfer").GetComponent<DataTransfer>().xp; }
-        catch (NullReferenceException) { GameObject.Find("XP").GetComponent<TextMeshProUGUI>().text = "Á¡¼ö¸¦ ºÒ·¯¿ÀÁö ¸øÇÔ"; }
+        {
+            var dtObj = GameObject.Find("DataTransfer");
+            string xpRaw = dtObj.GetComponent<DataTransfer>().xp;
+            GameObject.Find("XP").GetComponent<TextMeshProUGUI>().text = "ì ìˆ˜: " + xpRaw;
+
+            try
+            {
+                if (int.TryParse(xpRaw, out int score))
+                {
+                    dtObj.GetComponent<GalleryScoreBridge>()?.SaveScoreValue(score);
+                }
+            }
+            catch (Exception) { }
+        }
+        catch (NullReferenceException)
+        {
+            try { GameObject.Find("XP").GetComponent<TextMeshProUGUI>().text = "ì ìˆ˜ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í•¨"; }
+            catch (Exception) { }
+        }
+        catch (Exception)
+        {
+            try { GameObject.Find("XP").GetComponent<TextMeshProUGUI>().text = "ì ìˆ˜ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í•¨"; }
+            catch (Exception) { }
+        }
+
         yield return new WaitForSeconds(5f);
-        Destroy(GameObject.Find("Directional Light/Sound"));
-        SceneManager.LoadScene("Loby"); 
+
+        try { Destroy(GameObject.Find("Directional Light/Sound")); }
+        catch (Exception) { }
+
+        SceneManager.LoadScene("Loby");
     }
 }
+
