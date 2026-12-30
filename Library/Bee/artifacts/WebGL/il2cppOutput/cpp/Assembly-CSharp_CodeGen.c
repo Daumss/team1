@@ -56,6 +56,18 @@ extern void Fork_OnCollisionEnter2D_m4957F701B1DCD89004EC3B17427709DD5097C0D7 (v
 extern void Fork__ctor_mF83C8CD44521E9F6AC530DC920D10DED04F714C1 (void);
 extern void ForkHead_OnCollisionEnter2D_m03362746C38193E9FD0367CA55985018F4720983 (void);
 extern void ForkHead__ctor_mD73DCD92A85B7A3A38B2C5984690E290BFDBCC5C (void);
+extern void GalleryScoreBridge_Gallery_LoadScore_m0A69723DFB72677146B8580AF08747138790C2F1 (void);
+extern void GalleryScoreBridge_Gallery_SaveScore_m2875F4E72F8CF42D305016117EF506B21D876EA8 (void);
+extern void GalleryScoreBridge_add_OnLoaded_m784825A688B741C4F1BD0529A6382A125C06BEB5 (void);
+extern void GalleryScoreBridge_remove_OnLoaded_mB6A8B4074774B05CF7FA3F8075DD76B8F564ABB9 (void);
+extern void GalleryScoreBridge_add_OnSaved_m701AAC80F48D83127110D78B1BE34297DA1FE22A (void);
+extern void GalleryScoreBridge_remove_OnSaved_m0B1AED0DC2EC9655800E1D12F83F29CB37B5E820 (void);
+extern void GalleryScoreBridge_RequestLoad_m093769E0E5C0462B0C50835C4F245AD97C6872CD (void);
+extern void GalleryScoreBridge_SaveScoreValue_m9B8AD67C277610980FC36592E90794F148897DF0 (void);
+extern void GalleryScoreBridge_OnLoadScoreResult_m3B5BBB66DE541415190CFCDF7381E6AF8E1772ED (void);
+extern void GalleryScoreBridge_OnSaveScoreResult_mEC7DAC2EDB6805674218F864D6A94E12982B97D0 (void);
+extern void GalleryScoreBridge__ctor_m17DBC01A3CCCE184DB68E5B1445446E9EDFA92B3 (void);
+extern void ScoreResponse__ctor_m1112A7D41635450461ADD6FBC33F94E4F7A2072E (void);
 extern void HashCheck_Start_m5B991201B0A34035D21D586AEEAD5E599CAA791B (void);
 extern void HashCheck_run_mE6588117A79A37F6FA071B8EE044BF4C064F05BB (void);
 extern void HashCheck__ctor_m53A007EE320C01EDFCBB11F6FB39AF91E8BBC6B4 (void);
@@ -237,7 +249,7 @@ extern void Event_Precondition_m6F05EF86F45A29731CB64A0A818C685C612592B4 (void);
 extern void Event_ExecuteEvent_m7A71D87C3D938EF6F2DA7A56B44629EF0E1165DE (void);
 extern void Event_Cleanup_mB8276EA484D323AC24C01D1EABDFBD006B50903F (void);
 extern void Event__ctor_mEDD19394E94C2C491AC0EEEE0DBFDE382F3E89C6 (void);
-static Il2CppMethodPointer s_methodPointers[253] = 
+static Il2CppMethodPointer s_methodPointers[265] = 
 {
 	Jiggler_Start_m337C039B8AD2DC4B85E3E59978CE504211453A7C,
 	Jiggler_Update_m52A7EAE1669098A2CB211D46EEFADEFFAAF4CB0D,
@@ -288,6 +300,18 @@ static Il2CppMethodPointer s_methodPointers[253] =
 	Fork__ctor_mF83C8CD44521E9F6AC530DC920D10DED04F714C1,
 	ForkHead_OnCollisionEnter2D_m03362746C38193E9FD0367CA55985018F4720983,
 	ForkHead__ctor_mD73DCD92A85B7A3A38B2C5984690E290BFDBCC5C,
+	GalleryScoreBridge_Gallery_LoadScore_m0A69723DFB72677146B8580AF08747138790C2F1,
+	GalleryScoreBridge_Gallery_SaveScore_m2875F4E72F8CF42D305016117EF506B21D876EA8,
+	GalleryScoreBridge_add_OnLoaded_m784825A688B741C4F1BD0529A6382A125C06BEB5,
+	GalleryScoreBridge_remove_OnLoaded_mB6A8B4074774B05CF7FA3F8075DD76B8F564ABB9,
+	GalleryScoreBridge_add_OnSaved_m701AAC80F48D83127110D78B1BE34297DA1FE22A,
+	GalleryScoreBridge_remove_OnSaved_m0B1AED0DC2EC9655800E1D12F83F29CB37B5E820,
+	GalleryScoreBridge_RequestLoad_m093769E0E5C0462B0C50835C4F245AD97C6872CD,
+	GalleryScoreBridge_SaveScoreValue_m9B8AD67C277610980FC36592E90794F148897DF0,
+	GalleryScoreBridge_OnLoadScoreResult_m3B5BBB66DE541415190CFCDF7381E6AF8E1772ED,
+	GalleryScoreBridge_OnSaveScoreResult_mEC7DAC2EDB6805674218F864D6A94E12982B97D0,
+	GalleryScoreBridge__ctor_m17DBC01A3CCCE184DB68E5B1445446E9EDFA92B3,
+	ScoreResponse__ctor_m1112A7D41635450461ADD6FBC33F94E4F7A2072E,
 	HashCheck_Start_m5B991201B0A34035D21D586AEEAD5E599CAA791B,
 	HashCheck_run_mE6588117A79A37F6FA071B8EE044BF4C064F05BB,
 	HashCheck__ctor_m53A007EE320C01EDFCBB11F6FB39AF91E8BBC6B4,
@@ -497,10 +521,10 @@ extern void U3CStartU3Ed__2_MoveNext_mCDBC20EFD5EE2F2699ED580B3D74EF8CF10AC520_A
 extern void U3CStartU3Ed__2_SetStateMachine_m66DB2423FF09BDEFE660190D4B4826EC7D7F9EC1_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] = 
 {
-	{ 0x06000035, U3CStartU3Ed__2_MoveNext_mCDBC20EFD5EE2F2699ED580B3D74EF8CF10AC520_AdjustorThunk },
-	{ 0x06000036, U3CStartU3Ed__2_SetStateMachine_m66DB2423FF09BDEFE660190D4B4826EC7D7F9EC1_AdjustorThunk },
+	{ 0x06000041, U3CStartU3Ed__2_MoveNext_mCDBC20EFD5EE2F2699ED580B3D74EF8CF10AC520_AdjustorThunk },
+	{ 0x06000042, U3CStartU3Ed__2_SetStateMachine_m66DB2423FF09BDEFE660190D4B4826EC7D7F9EC1_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[253] = 
+static const int32_t s_InvokerIndices[265] = 
 {
 	5340,
 	5340,
@@ -550,6 +574,18 @@ static const int32_t s_InvokerIndices[253] =
 	4340,
 	5340,
 	4340,
+	5340,
+	7628,
+	7628,
+	4340,
+	4340,
+	4340,
+	4340,
+	4340,
+	4309,
+	4340,
+	4340,
+	5340,
 	5340,
 	5340,
 	5228,
@@ -758,15 +794,15 @@ static const int32_t s_InvokerIndices[253] =
 };
 static const Il2CppTokenRangePair s_rgctxIndices[9] = 
 {
-	{ 0x0200003D, { 0, 17 } },
-	{ 0x02000040, { 32, 5 } },
-	{ 0x02000041, { 37, 4 } },
-	{ 0x060000EC, { 17, 3 } },
-	{ 0x060000EE, { 20, 2 } },
-	{ 0x060000EF, { 22, 1 } },
-	{ 0x060000F0, { 23, 3 } },
-	{ 0x060000F1, { 26, 3 } },
-	{ 0x060000F2, { 29, 3 } },
+	{ 0x02000040, { 0, 17 } },
+	{ 0x02000043, { 32, 5 } },
+	{ 0x02000044, { 37, 4 } },
+	{ 0x060000F8, { 17, 3 } },
+	{ 0x060000FA, { 20, 2 } },
+	{ 0x060000FB, { 22, 1 } },
+	{ 0x060000FC, { 23, 3 } },
+	{ 0x060000FD, { 26, 3 } },
+	{ 0x060000FE, { 29, 3 } },
 };
 extern const uint32_t g_rgctx_HeapQueue_1_t6EE6C802FC0D7994017AFB50327C27E03EE74F89;
 extern const uint32_t g_rgctx_List_1_t3848F11B2578360D2F1FF5DB30FF4C1B7F8BA48E;
@@ -857,7 +893,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	253,
+	265,
 	s_methodPointers,
 	2,
 	s_adjustorThunks,

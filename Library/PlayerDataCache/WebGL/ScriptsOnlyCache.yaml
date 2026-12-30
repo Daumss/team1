@@ -12,6 +12,7 @@ ScriptsOnlyBuild:
     - Finish
     - Fork
     - ForkHead
+    - GalleryScoreBridge
     - Knife
     - Knifecollider
     - Loby
@@ -190,21 +191,21 @@ ScriptsOnlyBuild:
     - Class: 104
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 17372}
+      Script: {instanceID: 17368}
     - Class: 114
-      Script: {instanceID: 17418}
+      Script: {instanceID: 17416}
     - Class: 114
-      Script: {instanceID: 17708}
+      Script: {instanceID: 17706}
     - Class: 114
-      Script: {instanceID: 18600}
+      Script: {instanceID: 18604}
     - Class: 114
-      Script: {instanceID: 18644}
+      Script: {instanceID: 18648}
     - Class: 114
-      Script: {instanceID: 18798}
+      Script: {instanceID: 18806}
     - Class: 114
-      Script: {instanceID: 19016}
+      Script: {instanceID: 19026}
     - Class: 114
-      Script: {instanceID: 19656}
+      Script: {instanceID: 19670}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 157
@@ -255,55 +256,57 @@ ScriptsOnlyBuild:
     - Class: 111
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 17370}
+      Script: {instanceID: 17366}
     - Class: 114
-      Script: {instanceID: 17372}
+      Script: {instanceID: 17368}
     - Class: 114
-      Script: {instanceID: 17418}
+      Script: {instanceID: 17416}
     - Class: 114
-      Script: {instanceID: 17450}
+      Script: {instanceID: 17448}
     - Class: 114
-      Script: {instanceID: 17548}
+      Script: {instanceID: 17546}
     - Class: 114
-      Script: {instanceID: 17566}
+      Script: {instanceID: 17564}
     - Class: 114
-      Script: {instanceID: 17624}
+      Script: {instanceID: 17622}
     - Class: 114
-      Script: {instanceID: 17708}
+      Script: {instanceID: 17706}
     - Class: 114
       Script: {instanceID: 18060}
     - Class: 114
       Script: {instanceID: 18218}
     - Class: 114
-      Script: {instanceID: 18600}
+      Script: {instanceID: 18604}
     - Class: 114
-      Script: {instanceID: 18608}
+      Script: {instanceID: 18612}
     - Class: 114
-      Script: {instanceID: 18644}
+      Script: {instanceID: 18648}
     - Class: 114
-      Script: {instanceID: 18798}
+      Script: {instanceID: 18806}
     - Class: 114
-      Script: {instanceID: 18950}
-    - Class: 114
-      Script: {instanceID: 19016}
+      Script: {instanceID: 18960}
     - Class: 114
       Script: {instanceID: 19026}
     - Class: 114
-      Script: {instanceID: 19954}
+      Script: {instanceID: 19036}
     - Class: 114
-      Script: {instanceID: 19962}
+      Script: {instanceID: 19974}
     - Class: 114
-      Script: {instanceID: 20136}
+      Script: {instanceID: 19982}
     - Class: 114
-      Script: {instanceID: 20238}
+      Script: {instanceID: 20158}
     - Class: 114
-      Script: {instanceID: 20262}
+      Script: {instanceID: 20260}
     - Class: 114
-      Script: {instanceID: 20562}
+      Script: {instanceID: 20284}
     - Class: 114
-      Script: {instanceID: 20946}
+      Script: {instanceID: 20588}
     - Class: 114
-      Script: {instanceID: 20964}
+      Script: {instanceID: 20972}
+    - Class: 114
+      Script: {instanceID: 20994}
+    - Class: 114
+      Script: {instanceID: 23188}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 157
@@ -374,25 +377,25 @@ ScriptsOnlyBuild:
     - Class: 111
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 850}
+      Script: {instanceID: 846}
     - Class: 114
-      Script: {instanceID: 17370}
+      Script: {instanceID: 17366}
     - Class: 114
-      Script: {instanceID: 17372}
+      Script: {instanceID: 17368}
     - Class: 114
-      Script: {instanceID: 17418}
+      Script: {instanceID: 17416}
     - Class: 114
-      Script: {instanceID: 17442}
+      Script: {instanceID: 17440}
     - Class: 114
-      Script: {instanceID: 17582}
+      Script: {instanceID: 17580}
     - Class: 114
-      Script: {instanceID: 17624}
+      Script: {instanceID: 17622}
     - Class: 114
-      Script: {instanceID: 17638}
+      Script: {instanceID: 17636}
     - Class: 114
-      Script: {instanceID: 17702}
+      Script: {instanceID: 17700}
     - Class: 114
-      Script: {instanceID: 17708}
+      Script: {instanceID: 17706}
     - Class: 114
       Script: {instanceID: 17720}
     - Class: 114
@@ -418,51 +421,51 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 18420}
     - Class: 114
-      Script: {instanceID: 18468}
+      Script: {instanceID: 18470}
     - Class: 114
-      Script: {instanceID: 18526}
+      Script: {instanceID: 18530}
     - Class: 114
-      Script: {instanceID: 18600}
+      Script: {instanceID: 18604}
     - Class: 114
-      Script: {instanceID: 18644}
+      Script: {instanceID: 18648}
     - Class: 114
-      Script: {instanceID: 18664}
+      Script: {instanceID: 18668}
     - Class: 114
-      Script: {instanceID: 18670}
+      Script: {instanceID: 18674}
     - Class: 114
-      Script: {instanceID: 18720}
+      Script: {instanceID: 18726}
     - Class: 114
-      Script: {instanceID: 18770}
+      Script: {instanceID: 18776}
     - Class: 114
-      Script: {instanceID: 18798}
+      Script: {instanceID: 18806}
     - Class: 114
-      Script: {instanceID: 18862}
+      Script: {instanceID: 18870}
     - Class: 114
-      Script: {instanceID: 18950}
+      Script: {instanceID: 18960}
     - Class: 114
-      Script: {instanceID: 19016}
+      Script: {instanceID: 19026}
     - Class: 114
-      Script: {instanceID: 19142}
+      Script: {instanceID: 19154}
     - Class: 114
-      Script: {instanceID: 19312}
+      Script: {instanceID: 19326}
     - Class: 114
-      Script: {instanceID: 19544}
+      Script: {instanceID: 19558}
     - Class: 114
-      Script: {instanceID: 19614}
+      Script: {instanceID: 19628}
     - Class: 114
-      Script: {instanceID: 20004}
+      Script: {instanceID: 20024}
     - Class: 114
-      Script: {instanceID: 20406}
+      Script: {instanceID: 20432}
     - Class: 114
-      Script: {instanceID: 20518}
+      Script: {instanceID: 20544}
     - Class: 114
-      Script: {instanceID: 20572}
+      Script: {instanceID: 20598}
     - Class: 114
-      Script: {instanceID: 20716}
+      Script: {instanceID: 20742}
     - Class: 114
-      Script: {instanceID: 20748}
+      Script: {instanceID: 20774}
     - Class: 114
-      Script: {instanceID: 24174}
+      Script: {instanceID: 25084}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -1548,9 +1551,15 @@ ScriptsOnlyBuild:
     assemblyName: Unity.Postprocessing.Runtime
     namespaceName: UnityEngine.Rendering.PostProcessing
     className: AmbientOcclusion
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: GalleryScoreBridge
   platform: 20
   scenePathNames:
   - Assets/Scenes/Loby.unity
   - Assets/Scenes/SampleScene.unity
   - Assets/Scenes/Ending.unity
-  playerPath: C:/Users/user/Downloads/html
+  playerPath: C:/Users/user/Desktop/p

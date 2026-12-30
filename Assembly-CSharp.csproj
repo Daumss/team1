@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{E16AFF02-8AE6-E962-67A5-E2F805F00927}</ProjectGuid>
+    <ProjectGuid>{9E6C39BF-9231-3090-DA70-AC425AC0934C}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -99,6 +99,7 @@
     <Compile Include="Assets\Scripts\UI\AIL.cs" />
     <Compile Include="Assets\Scripts\Mechanics\KinematicObject.cs" />
     <Compile Include="Assets\Scripts\search.cs" />
+    <Compile Include="Assets\Scripts\gas\GalleryScoreBridge.cs" />
     <Compile Include="Assets\Scripts\Knife.cs" />
     <Compile Include="Assets\Scripts\UI\turns.cs" />
     <Compile Include="Assets\Scripts\View\AnimatedTile.cs" />

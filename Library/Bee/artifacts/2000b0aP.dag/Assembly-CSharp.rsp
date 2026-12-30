@@ -311,6 +311,7 @@
 "Assets/Scripts/Finish.cs"
 "Assets/Scripts/Fork.cs"
 "Assets/Scripts/ForkHead.cs"
+"Assets/Scripts/gas/GalleryScoreBridge.cs"
 "Assets/Scripts/HashCheck.cs"
 "Assets/Scripts/Knife.cs"
 "Assets/Scripts/Knifecollider.cs"

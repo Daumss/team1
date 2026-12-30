@@ -13,6 +13,7 @@
 		<type fullname="Finish" preserve="nothing"/>
 		<type fullname="Fork" preserve="nothing"/>
 		<type fullname="ForkHead" preserve="nothing"/>
+		<type fullname="GalleryScoreBridge" preserve="nothing"/>
 		<type fullname="hp" preserve="nothing"/>
 		<type fullname="Knife" preserve="nothing"/>
 		<type fullname="Knifecollider" preserve="nothing"/>

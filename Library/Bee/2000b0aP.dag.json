@@ -148,7 +148,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 99,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -2607,7 +2607,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 43016,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -3366,7 +3366,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 79258,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -4204,7 +4204,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 121064,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -5046,7 +5046,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 162085,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -5916,7 +5916,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 204178,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -6862,7 +6862,7 @@
       "ActionType": "WriteFile",
       "PayloadOffset": 247950,
       "PayloadLength": 27,
-      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team2",
+      "PayloadDebugContentSnippet": "C:\\Users\\user\\Desktop\\team1",
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -6878,7 +6878,7 @@
       "DisplayName": "Writing Assembly-CSharp.rsp",
       "ActionType": "WriteFile",
       "PayloadOffset": 248063,
-      "PayloadLength": 31340,
+      "PayloadLength": 31384,
       "PayloadDebugContentSnippet": "-target:library\r\n-out:\"Library",
       "Inputs": [],
       "InputFlags": [],
@@ -6894,7 +6894,7 @@
       "Annotation": "WriteText Library/Bee/artifacts/2000b0aP.dag/Assembly-CSharp.rsp2",
       "DisplayName": "Writing Assembly-CSharp.rsp2",
       "ActionType": "WriteFile",
-      "PayloadOffset": 279490,
+      "PayloadOffset": 279534,
       "PayloadLength": 0,
       "PayloadDebugContentSnippet": "",
       "Inputs": [],
@@ -7126,6 +7126,7 @@
         "Assets/Scripts/Finish.cs",
         "Assets/Scripts/Fork.cs",
         "Assets/Scripts/ForkHead.cs",
+        "Assets/Scripts/gas/GalleryScoreBridge.cs",
         "Assets/Scripts/HashCheck.cs",
         "Assets/Scripts/Knife.cs",
         "Assets/Scripts/Knifecollider.cs",
@@ -7158,6 +7159,7 @@
         "Library/Bee/artifacts/2000b0aP.dag/Assembly-CSharp.rsp"
       ],
       "InputFlags": [
+        0,
         0,
         0,
         0,
@@ -7492,7 +7494,7 @@
       "Annotation": "WriteText Library/Bee/artifacts/2000b0aP.dag/Assembly-CSharp.dll.mvfrm.rsp",
       "DisplayName": "Writing Assembly-CSharp.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
-      "PayloadOffset": 279586,
+      "PayloadOffset": 279630,
       "PayloadLength": 6207,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -8043,7 +8045,7 @@
     {
       "Annotation": "BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)",
       "DisplayName": "Extracting script serialization layouts",
-      "Action": "\"C:/Program Files/Unity/Hub/Editor/2023.1.22f1/Editor/Data\\Tools\\netcorerun\\netcorerun.exe\" \"C:/Program Files/Unity/Hub/Editor/2023.1.22f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\Cinemachine.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\Unity.AI.Navigation.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Postprocessing.Runtime.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll\" -a=\"C:\\Users\\user\\Desktop\\team2\\Library\\PackageCache\\com.unity.ext.nunit@2.0.3\\net40\\unity-custom\\nunit.framework.dll\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\Managed\\UnityEngine\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netfx\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netstandard\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\EditorExtensions\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\Extensions\\2.0.0\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\ref\\2.1.0\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\Managed\" -s=\"C:\\Users\\user\\Desktop\\team2\\Library\\Bee\\PlayerScriptAssemblies\" -s=\"C:\\Users\\user\\Desktop\\team2\\Library\\PackageCache\\com.unity.ext.nunit@2.0.3\\net40\\unity-custom\" -o=\"Library/BuildPlayerData/Player\" -rn=\"RuntimeInitializeOnLoads.json\" -tn=\"TypeDb-All.json\"",
+      "Action": "\"C:/Program Files/Unity/Hub/Editor/2023.1.22f1/Editor/Data\\Tools\\netcorerun\\netcorerun.exe\" \"C:/Program Files/Unity/Hub/Editor/2023.1.22f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\Cinemachine.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.AI.Navigation.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Postprocessing.Runtime.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll\" -a=\"C:\\Users\\user\\Desktop\\team1\\Library\\PackageCache\\com.unity.ext.nunit@2.0.3\\net40\\unity-custom\\nunit.framework.dll\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\Managed\\UnityEngine\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netfx\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netstandard\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\EditorExtensions\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\Extensions\\2.0.0\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\NetStandard\\ref\\2.1.0\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\2023.1.22f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\Managed\" -s=\"C:\\Users\\user\\Desktop\\team1\\Library\\Bee\\PlayerScriptAssemblies\" -s=\"C:\\Users\\user\\Desktop\\team1\\Library\\PackageCache\\com.unity.ext.nunit@2.0.3\\net40\\unity-custom\" -o=\"Library/BuildPlayerData/Player\" -rn=\"RuntimeInitializeOnLoads.json\" -tn=\"TypeDb-All.json\"",
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/2023.1.22f1/Editor/Data/Tools/netcorerun/netcorerun.exe",
         "C:/Program Files/Unity/Hub/Editor/2023.1.22f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe",
@@ -8280,6 +8282,6 @@
   "SharedResources": [],
   "Scanners": [],
   "Identifier": "Library/Bee/2000b0aP.dag.json",
-  "PayloadsFile": "C:/Users/user/Desktop/team2/Library/Bee/2000b0aP.dag.payloads",
+  "PayloadsFile": "C:/Users/user/Desktop/team1/Library/Bee/2000b0aP.dag.payloads",
   "RelativePathToRoot": "../.."
 }
